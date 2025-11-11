@@ -1,0 +1,75 @@
+{
+  "period": {
+    "start": "2025-11-04T17:51:47.961260",
+    "end": "2025-11-11T17:51:47.961260",
+    "days": 7
+  },
+  "heart_rate": {
+    "average": 70.0,
+    "resting_average": null,
+    "min": 70,
+    "max": 70,
+    "data_points": [
+      {
+        "value": 70,
+        "timestamp": "2025-11-09T18:43:00"
+      }
+    ]
+  },
+  "steps": {
+    "total": 14718,
+    "daily_average": 2103,
+    "daily_data": [
+      {
+        "date": "2025-11-09",
+        "steps": 203
+      },
+      {
+        "date": "2025-11-10",
+        "steps": 11797
+      },
+      {
+        "date": "2025-11-11",
+        "steps": 2718
+      }
+    ]
+  },
+  "sleep": {
+    "average_hours": 0.0,
+    "total_hours": 0.0,
+    "sessions": []
+  },
+  "calories": {
+    "total": 7580,
+    "daily_average": 1083
+  },
+  "distance": {
+    "total_meters": 9717,
+    "total_km": 9.72,
+    "daily_average": 1388,
+    "daily_average_km": 1.39
+  },
+  "weight": {
+    "latest": 69,
+    "readings": [
+      {
+        "value_kg": 69,
+        "timestamp": "2025-11-09T18:37:34.501000"
+      }
+    ]
+  },
+  "blood_pressure": {
+    "average_systolic": null,
+    "average_diastolic": null,
+    "readings": []
+  },
+  "oxygen_saturation": {
+    "average": 100.0,
+    "readings": [
+      {
+        "value": 100,
+        "timestamp": "2025-11-09T18:43:00"
+      }
+    ]
+  }
+}
